@@ -1,16 +1,15 @@
-## Hi there 👋
+## Beatriz Fernandes Ferreira
 
-<!--
-**biazinhavc37-design/biazinhavc37-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Atualmente sou aluna da NextCoders estou no curso de Desenvolvedor ASP.NET Core.
 
-Here are some ideas to get you started:
+## Tecnologia
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Hotelaria e Turismo
+Rotinas de Escritorio
+Empregabilidade
+Operador de Caixa
+
+## Contato
+
+[Linkedin](https://www.linkedin.com/feed/)
+
